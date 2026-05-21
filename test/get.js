@@ -6,7 +6,7 @@ require('../app')
 function createSearchParams(obj, url) {
     return new URLSearchParams({
         ...obj,
-        url: url || 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1024px-Node.js_logo.svg.png'
+        url: url || 'https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png'
     })
 }
 
@@ -25,7 +25,7 @@ describe('Valid requests', function () {
         expect(response.status).to.equal(200)
         expect(response.headers.get('Content-Type')).to.equal('image/jpeg')
         const imageData = await response.blob()
-        expect(imageData.size).to.equal(10300)
+        expect(imageData.size).to.equal(11747)
     });
 
     it('Cache image response', async () => {
